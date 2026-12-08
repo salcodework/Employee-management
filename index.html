@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Employee Management Portal</h1>
+        <p>Manage Employee Records</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Add Employee</h2>
+
+        <form id="employeeForm">
+            <input type="text" id="name" placeholder="Employee Name" required>
+
+            <input type="email" id="email" placeholder="Email Address" required>
+
+            <input type="text" id="department" placeholder="Department" required>
+
+            <input type="text" id="position" placeholder="Job Position" required>
+
+            <button type="submit" id="submitBtn">Add Employee</button>
+        </form>
+
+        <h2>Employee Records</h2>
+
+        <input type="text" id="search" placeholder="Search Employee">
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Department</th>
+                        <th>Position</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="employeeList">
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
